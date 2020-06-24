@@ -6,4 +6,4 @@ Saves and manages frequently-entered text for later pasting into email and newsg
 
 Beta releases of Thunderbird are not officially supported.
 
-At this time, **Clippings is NOT compatible with Thunderbird 78**.  [More info here](https://aecreations.blogspot.com/2020/06/clippings-not-compatible-with.html).
+At this time, **Clippings is NOT compatible with Thunderbird 78**.  [More info](https://aecreations.blogspot.com/2020/06/clippings-not-compatible-with.html).
