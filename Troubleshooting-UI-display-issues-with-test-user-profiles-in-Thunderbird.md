@@ -5,7 +5,7 @@ System info:
 
 Running Windows 10 in a Parallels VM.
 
-Thunderbird doesn't display properly with the default UI (no window title bar, no menu bar) - the main window suddenly disappears from the screen.  Another symptom: it isn't possible to resize the window.  I suspect a compatibility issue with the graphics card on the new iMac.
+Thunderbird doesn't display properly with the default UI (no window title bar, no menu bar) - the main window suddenly disappears from the screen.  Clicking on the task bar button for Thunderbird may make it reappear, but it may vanish again when hovering the mouse anywhere within the window. Another symptom: it isn't possible to resize the window.  I suspect a compatibility issue with the graphics card on the new iMac.
 
 Reproducible on Thunderbird versions 60, 68 and 78.  Turning off hardware acceleration in Thunderbird options doesn't work.
 
