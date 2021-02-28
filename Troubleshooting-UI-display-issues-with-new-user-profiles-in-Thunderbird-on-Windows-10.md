@@ -11,4 +11,4 @@ I suspect a compatibility issue with the graphics card on this iMac.
 
 Reproducible on Thunderbird versions 60, 68 and 78.  Turning off hardware acceleration in Thunderbird options doesn't work.
 
-**Solution:** Turn on the title bar in the Thunderbird window.  In Thunderbird versions 68 and 78, right-click on the toolbar, select Customize, then tick the checkbox to show the title bar.  In Thunderbird 60, go to Options -> Advanced -> General tab, click Config Editor, then set the user pref "mail.tabs.drawInTitleBar" to "false".
+**Solution:** Turn on the title bar in the Thunderbird window.  Go to the Thunderbird profile folder, open "prefs.js" for editing, and then change the user pref "mail.tabs.drawInTitleBar" to "false".
