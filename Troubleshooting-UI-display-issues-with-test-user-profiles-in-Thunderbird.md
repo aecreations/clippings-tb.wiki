@@ -1,0 +1,12 @@
+System info:
+- iMac (Retina 4K, 21.5-inch, 2019)
+- Intel Core i7-8700
+- Graphics: Radeon Pro 560X 4 GB
+
+Running Windows 10 in a Parallels VM.
+
+Thunderbird doesn't display properly with the default UI (no window title bar, no menu bar) - the main window suddenly disappears from the screen.  I suspect a compatibility issue with the graphics card on the new iMac.
+
+Reproducible on Thunderbird versions 60, 68 and 78.  Turning off hardware acceleration in Thunderbird options doesn't work.
+
+**Discovered workaround:** Turn on the title bar in the Thunderbird window.  In Thunderbird versions 68 and 78, right-click on the toolbar, select Customize, then tick the checkbox to show the title bar.  In Thunderbird 60, go to Options -> Advanced -> General tab, click Config Editor, then set the user pref "mail.tabs.drawInTitleBar" to "false".
