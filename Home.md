@@ -4,7 +4,7 @@ Saves and manages frequently-entered text for later pasting into messages in Thu
 
 ## News
 
-### Clippings for Thunderbird 6.1 - Now Available
+### Clippings for Thunderbird 6.1.1 - Now Available
 
 More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings-tb+release) or the [AE Creations website](https://aecreations.sourceforge.io/clippings/install.php).
 
