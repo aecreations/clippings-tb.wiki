@@ -1,6 +1,10 @@
-**Clippings - save frequently-entered text for pasting later**
+### Clippings: Save frequently-entered text for pasting later
 
 Saves and manages frequently-entered text for later pasting into messages in Thunderbird. Pasting a clipping is accomplished with just two mouse clicks, eliminating the hassle of retyping or repetitive copying and pasting.
+
+Learn more and install the Thunderbird extension from the [AE Creations website](https://aecreations.sourceforge.io/clippings/). Clippings for Thunderbird is also available from [Add-ons for Thunderbird](https://addons.thunderbird.net/en-US/thunderbird/addon/clippings-tb/).
+
+Do you want Clippings in your language?  Go to the [Clippings project on Crowdin](https://crowdin.com/project/clippings) to contribute a translation.
 
 ## News
 
