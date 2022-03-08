@@ -3,8 +3,8 @@ Links to Third-Party Source Files
 Dexie 2.0.4:
 https://github.com/dfahlander/Dexie.js/blob/v2.0.4/dist/dexie.min.js
 
-DOMPurify 2.3.4:
-https://github.com/cure53/DOMPurify/blob/2.3.4/dist/purify.min.js
+DOMPurify 2.3.6:
+https://github.com/cure53/DOMPurify/blob/2.3.6/dist/purify.min.js
 
 Fancytree 2.30.2:
 https://github.com/mar10/fancytree/blob/v2.30.2/dist/jquery.fancytree-all-deps.min.js
