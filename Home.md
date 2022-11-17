@@ -2,7 +2,7 @@
 
 Saves and manages frequently-entered text for later pasting into messages in Thunderbird. Pasting a clipping is accomplished with just two mouse clicks, eliminating the hassle of retyping or repetitive copying and pasting.
 
-Learn more and install the Thunderbird extension from the [AE Creations website](https://aecreations.sourceforge.io/clippings/). Clippings for Thunderbird is also available from [Add-ons for Thunderbird](https://addons.thunderbird.net/en-US/thunderbird/addon/clippings-tb/).
+Learn more and install the Thunderbird extension from the [AE Creations website](https://aecreations.io/clippings/). Clippings for Thunderbird is also available from [Add-ons for Thunderbird](https://addons.thunderbird.net/thunderbird/addon/clippings-tb/).
 
 Do you want Clippings in your language?  Go to the [Clippings project on Crowdin](https://crowdin.com/project/clippings) to contribute a translation.
 
@@ -10,6 +10,6 @@ Do you want Clippings in your language?  Go to the [Clippings project on Crowdin
 
 ### Clippings for Thunderbird 6.2.3 - Now Available
 
-More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings-tb+release) or the [AE Creations website](https://aecreations.sourceforge.io/clippings/install.php).
+More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings-tb+release) or the [AE Creations website](https://aecreations.io/clippings/install.php).
 
 Beta releases of Thunderbird are not officially supported.
