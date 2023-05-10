@@ -23,6 +23,7 @@ https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.ui.position.
 
 Moment.js 2.29.4:
 https://github.com/moment/moment/blob/2.29.4/min/moment.min.js
+https://github.com/moment/moment/blob/2.29.4/min/locales.min.js
 
 rdflib.js 0.16.2:
 https://github.com/linkeddata/rdflib.js/blob/v0.16.2/dist/rdflib.js
