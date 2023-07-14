@@ -8,8 +8,8 @@ Do you want Clippings in your language?  Go to the [Clippings project on Crowdin
 
 ## News
 
-### Clippings for Thunderbird 6.2.6 - Now Available
+### Clippings for Thunderbird versions 6.2.6 and 6.3 Now Available
 
-More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings-tb+release) or the [AE Creations website](https://aecreations.io/clippings/install.php).
+Version 6.2.6 is compatible with Thunderbird 91-102, and version 6.3 is compatible with Thunderbird 115. More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings-tb+release) or the [AE Creations website](https://aecreations.io/clippings/install.php).
 
 Beta releases of Thunderbird are not officially supported.
