@@ -21,9 +21,9 @@ https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.contextMenu.
 jQuery Position 1.12.1 (included with contextMenu):
 https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.ui.position.min.js
 
-Moment.js 2.29.4:
-https://github.com/moment/moment/blob/2.29.4/min/moment.min.js
-https://github.com/moment/moment/blob/2.29.4/min/locales.min.js
+Moment.js 2.30.1:
+https://github.com/moment/moment/blob/2.30.1/min/moment.min.js
+https://github.com/moment/moment/blob/2.30.1/min/locales.min.js
 
 rdflib.js 0.16.2:
 https://github.com/linkeddata/rdflib.js/blob/v0.16.2/dist/rdflib.js
