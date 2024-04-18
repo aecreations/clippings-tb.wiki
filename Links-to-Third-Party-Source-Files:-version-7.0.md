@@ -6,11 +6,11 @@ https://github.com/dexie/Dexie.js/blob/v3.2.7/dist/dexie.min.js
 DOMPurify 3.1.0:
 https://github.com/cure53/DOMPurify/blob/3.1.0/dist/purify.min.js
 
-Fancytree 2.38.3:
-https://github.com/mar10/fancytree/blob/v2.38.3/dist/jquery.fancytree-all-deps.min.js
-https://github.com/mar10/fancytree/blob/v2.38.3/dist/modules/jquery.fancytree.dnd5.js
-https://github.com/mar10/fancytree/blob/v2.38.3/dist/modules/jquery.fancytree.filter.js
-https://github.com/mar10/fancytree/blob/v2.38.3/dist/skin-win8/ui.fancytree.min.css
+Fancytree 2.33.0:
+https://github.com/mar10/fancytree/blob/v2.33.0/dist/jquery.fancytree-all-deps.min.js
+https://github.com/mar10/fancytree/blob/v2.33.0/dist/modules/jquery.fancytree.dnd5.js
+https://github.com/mar10/fancytree/blob/v2.33.0/dist/modules/jquery.fancytree.filter.js
+https://github.com/mar10/fancytree/blob/v2.33.0/dist/skin-win8/ui.fancytree.min.css
 
 jQuery 3.7.0:
 https://code.jquery.com/jquery-3.7.0.min.js
