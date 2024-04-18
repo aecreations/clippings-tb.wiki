@@ -15,8 +15,9 @@ https://github.com/mar10/fancytree/blob/v2.33.0/dist/skin-win8/ui.fancytree.min.
 jQuery 3.7.1:
 https://code.jquery.com/jquery-3.7.1.min.js
 
-jQuery contextMenu 2.6.3:
-https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.contextMenu.min.js
+jQuery contextMenu 2.9.2:
+https://github.com/swisnl/jQuery-contextMenu/blob/2.9.2/dist/jquery.contextMenu.min.js
+https://github.com/swisnl/jQuery-contextMenu/blob/2.9.2/dist/jquery.contextMenu.css
 
 jQuery Position 1.12.1 (included with contextMenu):
 https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.ui.position.min.js
