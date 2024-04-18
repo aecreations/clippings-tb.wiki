@@ -20,7 +20,7 @@ https://github.com/swisnl/jQuery-contextMenu/blob/2.9.2/dist/jquery.contextMenu.
 https://github.com/swisnl/jQuery-contextMenu/blob/2.9.2/dist/jquery.contextMenu.css
 
 jQuery Position 1.12.1 (included with contextMenu):
-https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.ui.position.min.js
+https://github.com/swisnl/jQuery-contextMenu/blob/2.9.2/dist/jquery.ui.position.min.js
 
 Moment.js 2.30.1:
 https://github.com/moment/moment/blob/2.30.1/min/moment.min.js
