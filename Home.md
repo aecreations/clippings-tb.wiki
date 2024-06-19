@@ -8,7 +8,7 @@ Do you want Clippings in your language?  Go to the [Clippings project on Crowdin
 
 ## News
 
-### Clippings for Thunderbird 6.3.4 Now Available
+### Clippings for Thunderbird 6.3.5 Now Available
 
 Version 6.3 is compatible with Thunderbird 115. More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings-tb+release) or the [AE Creations website](https://aecreations.io/clippings/install.php).
 
