@@ -8,8 +8,6 @@ Do you want Clippings in your language?  Go to the [Clippings project on Crowdin
 
 ## News
 
-### Clippings for Thunderbird 7.0.2 Now Available
+### Clippings for Thunderbird 7.0.3 Now Available
 
-Compatible with Thunderbird 128. More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings-tb+release) or the [AE Creations website](https://aecreations.io/clippings/install.php).
-
-Beta releases of Thunderbird are not officially supported.
+Compatible with Thunderbird 128 and newer. More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/clippings-tb+release) or the [AE Creations website](https://aecreations.io/clippings/install.php).
